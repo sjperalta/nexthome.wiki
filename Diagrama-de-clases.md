@@ -3,20 +3,20 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
 ### Diagrama de Clases para NexHome
 
 ```plaintext
-+--------------------+            +---------------------+             +---------------------+
-|      User          | <--------- | Administrator: User | <---------- | ReservationRequest  |
-+--------------------+            +---------------------+             +---------------------+
-| - id: int          |            | + createUser()      |             | - id: int           |
-| - firstName: String|            | + uploadUserDocuments()|          | - lotId: int        |
-| - lastName: String |            | + changeStatus()    |             | - status: String    |
-| - email: String    |            | ---------------------             | - paymentTerm: int  |
-| - password: String |                                                | - documents: string |
-+--------------------+                                                | - userId: int       |
-| + register()       |                                                +---------------------+
-| + login()          |                                                | + createRequest()   |
-| + recoverPassword()|                                                | + approveRequest()  |
-+--------------------+                                                | + rejectRequest()   |
-                                                                      +---------------------+
++--------------------+            +---------------------+             +-----------------------+
+|      User          | <--------- | Administrator: User | <---------- | ReservationRequest    |
++--------------------+            +---------------------+             +-----------------------+
+| - id: int          |            | + createUser()      |             | - id: int             |
+| - firstName: String|            | + uploadUserDocuments()|          | - lotId: int          |
+| - lastName: String |            | + changeStatus()    |             | - status: String      |
+| - email: String    |            | ---------------------             | - paymentTerm: int    |
+| - password: String |                                                | - national_id: string |
++--------------------+                                                | - userId: int         |
+| + register()       |                                                +-----------------------+
+| + login()          |                                                | + createRequest()     |
+| + recoverPassword()|                                                | + approveRequest()    |
++--------------------+                                                | + rejectRequest()     |
+                                                                      +-----------------------+
                                                                                 ^
                                              -----------------------------------|
                                             |
