@@ -21,12 +21,12 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                              -----------------------------------|
                                             |
                                             |
-                                  +----------------------+
-                                  |      Project         |
-                                  +----------------------+
-                                  | - id: int            |
-                                  | - name: String       |
-                                  | - address: String    |
+                                  +----------------------+             +-----------------------+
+                                  |      Project         | <---------- |         Plan          |
+                                  +----------------------+             +-----------------------+
+                                  | - id: int            |             | - id: int             |
+                                  | - name: String       |             | - documentUrl: string |
+                                  | - address: String    |             +-----------------------+
                                   | - lotCount: int      |
                                   | - pricePerSquareMeter: float|
                                   | - interestRate: float|
@@ -57,16 +57,32 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                             |
                                             |
                                   +----------------------+
-                                  |  PaymentPlan         |
+                                  |  Contract            |
                                   +----------------------+
                                   | - id: int            |
-                                  | - installmentAmount: float|
-                                  | - paymentDate: Date  |
+                                  | - interest rate: int |
+                                  | - start Date: date   |
+                                  | - end Date: date     |
+                                  | - tota_amount: int   |
+                                  | - payment_frecuency: int |
+                                  | - payment_schedule: int  |
                                   | - status: String     |
-                                  | - requestId: int     |
+                                  | - lotId: int         |
                                   +----------------------+
-                                  | + calculateInstallments() |
-                                  | + generatePlan()     |
+                                  | + generatePaymentSchedule() |
+                                  +----------------------+
+                                            ^
+                                            |
+                                            |
+                                  +----------------------+
+                                  |   PaymentSchedule    |
+                                  +----------------------+
+                                  | - id: int            |
+                                  | - payment type: int  |
+                                  | - payment date: date |
+                                  | - payment due date: date |
+                                  | - amount: float      |
+                                  | - contractId: int    |
                                   +----------------------+
                                             ^
                                             |
@@ -77,8 +93,10 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                   | - id: int            |
                                   | - amount: float      |
                                   | - date: Date         |
-                                  | - receipt: String    |
-                                  | - requestId: int     |
+                                  | - fees: float        |
+                                  | - documentId: string |
+                                  | - status: string     |
+                                  | - userId: string     |
                                   +----------------------+
                                   | + registerPayment()  |
                                   | + approvePayment()   |
