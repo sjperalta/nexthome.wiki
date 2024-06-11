@@ -21,24 +21,24 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                              -----------------------------------|
                                             |
                                             |
-                                  +----------------------+             +-----------------------+
-                                  |      Project         | <---------- |         Plan          |
-                                  +----------------------+             +-----------------------+
-                                  | - id: int            |             | - id: int             |
-                                  | - name: String       |             | - documentUrl: string |
-                                  | - address: String    |             +-----------------------+
-                                  | - lotCount: int      |
-                                  | - pricePerSquareMeter: float|
-                                  | - interestRate: float|
-                                  | - lotSize: float     |
-                                  +----------------------+
-                                  | + addProject()       |
-                                  | + editProject()      |
-                                  | + deleteProject()    |
-                                  | + searchProject()    |
-                                  | + addLots()          |
-                                  | + addLot()           |
-                                  +----------------------+
+                                  +-----------------------------+             +------------------------------+
+                                  |      Project                | <---------- |         Plan                 |
+                                  +---------------------------- +             +------------------------------+
+                                  | - id: int                   |             | - id: int                    |
+                                  | - name: String              |             | - documentUrl: string        |
+                                  | - address: String           |             +------------------------------+
+                                  | - lotCount: int             |             | + addPlan()                  |
+                                  | - pricePerSquareMeter: float|             | + associateWithLot(lot, zone)|
+                                  | - interestRate: float       |             +------------------------------+
+                                  | - lotSize: float            |
+                                  +-----------------------------+
+                                  | + addProject()              |
+                                  | + editProject()             |
+                                  | + deleteProject()           |
+                                  | + searchProject()           |
+                                  | + addLots()                 |
+                                  | + addLot()                  |
+                                  +-----------------------------+
                                             ^
                                             |
                                             |
@@ -74,16 +74,16 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                             ^
                                             |
                                             |
-                                  +----------------------+
-                                  |   PaymentSchedule    |
-                                  +----------------------+
-                                  | - id: int            |
-                                  | - payment type: int  |
-                                  | - payment date: date |
+                                  +--------------------------+
+                                  |   PaymentSchedule        |
+                                  +--------------------------+
+                                  | - id: int                |
+                                  | - payment type: int      |
+                                  | - payment date: date     |
                                   | - payment due date: date |
-                                  | - amount: float      |
-                                  | - contractId: int    |
-                                  +----------------------+
+                                  | - amount: float          |
+                                  | - contractId: int        |
+                                  +--------------------------+
                                             ^
                                             |
                                             |
