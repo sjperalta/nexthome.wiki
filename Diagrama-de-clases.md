@@ -1,0 +1,97 @@
+Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de clases para el sistema NexHome:
+
+### Diagrama de Clases para NexHome
+
+```plaintext
++--------------------+            +---------------------+             +---------------------+
+|      User          | <--------- | ReservationRequest  | <---------- | Administrator: User |
++--------------------+            +---------------------+             +---------------------+
+| - id: int          |            | - id: int           |             | - id: int           |
+| - firstName: String|            | - lotId: int        |             | - firstName: String |
+| - lastName: String |            | - status: String    |             | - lastName: String  |
+| - email: String    |            | - paymentTerm: int  |             | - email: String     |
+| - password: String |            | - documents: String |             | - password: String  |
++--------------------+            | - userId: int       |             +---------------------+
+| + register()       |            +---------------------+             | + createRequest()   |
+| + login()          |            | + create()          |             | + viewRequest()     |
+| + recoverPassword()|            | + uploadDocuments() |             | + approveRequest()  |
++--------------------+            | + changeStatus()    |             | + rejectRequest()   |
+                                  +---------------------+             +---------------------+
+                                            ^
+                                            |
+                                            |
+                                  +----------------------+
+                                  |      Project         |
+                                  +----------------------+
+                                  | - id: int            |
+                                  | - name: String       |
+                                  | - address: String    |
+                                  | - lotCount: int      |
+                                  | - pricePerSquareMeter: float|
+                                  | - interestRate: float|
+                                  | - lotSize: float     |
+                                  +----------------------+
+                                  | + addProject()       |
+                                  | + editProject()      |
+                                  | + deleteProject()    |
+                                  | + searchProject()    |
+                                  | + addLots()          |
+                                  | + addLot()           |
+                                  +----------------------+
+                                            ^
+                                            |
+                                            |
+                                  +----------------------+
+                                  |       Lot            |
+                                  +----------------------+
+                                  | - id: int            |
+                                  | - size: float        |
+                                  | - status: String     |
+                                  | - projectId: int     |
+                                  +----------------------+
+                                  | + reserve()          |
+                                  | + release()          |
+                                  +----------------------+
+                                            ^
+                                            |
+                                            |
+                                  +----------------------+
+                                  |  PaymentPlan         |
+                                  +----------------------+
+                                  | - id: int            |
+                                  | - installmentAmount: float|
+                                  | - paymentDate: Date  |
+                                  | - status: String     |
+                                  | - requestId: int     |
+                                  +----------------------+
+                                  | + calculateInstallments() |
+                                  | + generatePlan()     |
+                                  +----------------------+
+                                            ^
+                                            |
+                                            |
+                                  +----------------------+
+                                  |      Payment         |
+                                  +----------------------+
+                                  | - id: int            |
+                                  | - amount: float      |
+                                  | - date: Date         |
+                                  | - receipt: String    |
+                                  | - requestId: int     |
+                                  +----------------------+
+                                  | + registerPayment()  |
+                                  | + approvePayment()   |
+                                  +----------------------+
+```
+
+### Explicación del Diagrama de Clases
+
+1. **Usuario**: Representa a los usuarios del sistema. Incluye atributos como id, nombre, apellido, email, y contraseña. Tiene métodos para registrar, iniciar sesión y recuperar la contraseña.
+2. **Administrador**: Hereda de Usuario y tiene métodos adicionales para crear, revisar, aprobar y rechazar solicitudes de reserva.
+3. **SolicitudReserva**: Representa una solicitud de reserva de lote. Incluye atributos como id, idLote, estado, plazoPago, documentos, y usuarioId. Tiene métodos para crear, cargar documentos y cambiar el estado.
+4. **Proyecto**: Representa un proyecto que incluye varios lotes. Incluye atributos como id, nombre, direccion, cantidadLotes, precioPorVara, interes, y tamanoLote. Tiene métodos para agregar, editar, eliminar y buscar proyectos.
+5. **Lote**: Representa un lote específico dentro de un proyecto. Incluye atributos como id, tamano, estado y proyectoId. Tiene métodos para reservar y liberar el lote.
+6. **PlanDePago**: Representa el plan de pagos de una solicitud de reserva aprobada. Incluye atributos como id, montoCuota, fechaPago, estado y solicitudId. Tiene métodos para calcular cuotas y generar el plan.
+7. **Pago**: Representa un pago realizado por el usuario. Incluye atributos como id, monto, fecha, comprobante y solicitudId. Tiene métodos para registrar y aprobar el pago.
+
+Este diagrama proporciona una estructura clara y organizada de las clases y sus relaciones dentro del sistema NexHome, facilitando así el desarrollo y mantenimiento del sistema.
