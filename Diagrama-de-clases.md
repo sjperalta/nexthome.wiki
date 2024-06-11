@@ -4,20 +4,21 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
 
 ```plaintext
 +--------------------+            +---------------------+             +---------------------+
-|      User          | <--------- | ReservationRequest  | <---------- | Administrator: User |
+|      User          | <--------- | Administrator: User | <---------- | ReservationRequest  |
 +--------------------+            +---------------------+             +---------------------+
-| - id: int          |            | - id: int           |             | - id: int           |
-| - firstName: String|            | - lotId: int        |             | - firstName: String |
-| - lastName: String |            | - status: String    |             | - lastName: String  |
-| - email: String    |            | - paymentTerm: int  |             | - email: String     |
-| - password: String |            | - documents: String |             | - password: String  |
-+--------------------+            | - userId: int       |             +---------------------+
-| + register()       |            +---------------------+             | + createRequest()   |
-| + login()          |            | + create()          |             | + viewRequest()     |
-| + recoverPassword()|            | + uploadDocuments() |             | + approveRequest()  |
-+--------------------+            | + changeStatus()    |             | + rejectRequest()   |
-                                  +---------------------+             +---------------------+
-                                            ^
+| - id: int          |            | + createUser()      |             | - id: int           |
+| - firstName: String|            | + uploadUserDocuments()|          | - lotId: int        |
+| - lastName: String |            | + changeStatus()    |             | - status: String    |
+| - email: String    |            | ---------------------             | - paymentTerm: int  |
+| - password: String |                                                | - documents: string |
++--------------------+                                                | - userId: int       |
+| + register()       |                                                +---------------------+
+| + login()          |                                                | + createRequest()   |
+| + recoverPassword()|                                                | + approveRequest()  |
++--------------------+                                                | + rejectRequest()   |
+                                                                      +---------------------+
+                                                                                ^
+                                             -----------------------------------|
                                             |
                                             |
                                   +----------------------+
