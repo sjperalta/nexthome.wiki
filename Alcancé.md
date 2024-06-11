@@ -36,9 +36,9 @@ Descripción: El sistema debe gestionar el cálculo y la planificación de los p
 
 ### 5. Gestión de Pagos de Financiamientos
 Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
-* RF4.1: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
-* RF4.2: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema actualizar el saldo pendiente del financiamiento del terreno.
-* RF4.3: El sistema debe enviar notificaciones a los usuarios cuando se realice un pago y cuando se acerque la fecha de vencimiento de una cuota.
+* RF5.1: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
+* RF5.2: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema actualizar el saldo pendiente del financiamiento del terreno.
+* RF5.3: El sistema debe enviar notificaciones a los usuarios cuando se realice un pago y cuando se acerque la fecha de vencimiento de una cuota.
 
 ### 6. Gestión de Mora y Cobranza
 Descripción: El sistema debe gestionar los préstamos en mora.
