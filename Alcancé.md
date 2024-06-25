@@ -12,6 +12,9 @@ Descripción: El sistema debe permitir el registro de nuevos usuarios.
 * RF1.3: El sistema debe enviar un correo de confirmación al correo del usuario despues de ser registrado por el sistema.
 * RF1.4: El sistema debe permitir a los usuarios recuperar su contraseña mediante el correo electrónico.
 
+## Diagrama
+![1  Cuentas de Usuario-2024-06-25-235311](https://github.com/sjperalta/nexthome/assets/122115892/f26d777a-41c7-4f7e-adbe-13b2274fdb1e)
+
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/4fe65bdf-d7d5-4a49-804a-947c2f1af59c/version/v0.1/edit
 
 ### 2. Administración de solicitudes de Reserva
@@ -22,6 +25,8 @@ Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos d
 * RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
 
 ### Diagrama
+![2  Solicitud de Reserva-2024-06-25-235357](https://github.com/sjperalta/nexthome/assets/122115892/c0d1c3d5-37cc-442b-8a74-0ce7f60a80ab)
+
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/995920ea-1acd-4bad-940c-b08d5c333b25/version/v0.1/edit
 
 ### 3. Gestión de Proyectos
@@ -32,6 +37,8 @@ Descripción: El sistema debe gestionar la información de los proyectos disponi
 * RF3.3: El sistema debe permitir a los usuarios buscar proyectos por nombre.
 
 ### Diagrama
+![3  Gestion de proyectos-2024-06-25-235418](https://github.com/sjperalta/nexthome/assets/122115892/ded16260-2d9d-40db-8548-1df9e36d6775)
+
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/f5b8cd3e-146c-4a1b-8f2f-72a79315274f/version/v0.1/edit
 
 ### 4. Gestión de Pagos de Financiamientos
@@ -43,6 +50,8 @@ Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
 * RF4.5: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo, incluyendo la reserva, prima, las cuotas.
 
 ### Diagrama
+![4  Financiamientos-2024-06-25-235443](https://github.com/sjperalta/nexthome/assets/122115892/95017c69-075c-47d9-9d72-b0a3b193fa85)
+
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/87d5128a-c420-44a7-a5aa-ac7d1925206c/version/v0.1/edit
 
 ### 5. Reportes y Estados de Cuenta
@@ -53,6 +62,8 @@ Descripción: El sistema debe generar reportes y estados de cuenta para los usua
 * RF5.4: El sistema debe permitir a los administradores ver un balance por proyecto y un balance general.
 
 ### Diagrama
+![5  Reporteria-2024-06-25-235500](https://github.com/sjperalta/nexthome/assets/122115892/9ebd25b9-17b0-4249-9a49-fe3f9b4cc9ca)
+
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/5c4987a0-e27e-40c9-9c98-a5604138b3bd/version/v0.1/edit
 
 ### 6. Seguridad y Autenticación
