@@ -12,52 +12,55 @@ Descripción: El sistema debe permitir el registro de nuevos usuarios.
 * RF1.3: El sistema debe enviar un correo de confirmación al correo del usuario despues de ser registrado por el sistema.
 * RF1.4: El sistema debe permitir a los usuarios recuperar su contraseña mediante el correo electrónico.
 
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/4fe65bdf-d7d5-4a49-804a-947c2f1af59c/version/v0.1/edit
+
 ### 2. Administración de solicitudes de Reserva
 Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos de los usuarios.
-* RF2.1: El sistema debe permitir a los administrador crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado y el plazo de pago.
+* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado y el plazo de pago.
 * RF2.2: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
 * RF2.3: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
 * RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
+
+### Diagrama
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/995920ea-1acd-4bad-940c-b08d5c333b25/version/v0.1/edit
 
 ### 3. Gestión de Proyectos
 Descripción: El sistema debe gestionar la información de los proyectos disponibles.
 
 * RF3.1: El sistema debe permitir a los administradores agregar nuevos proyectos proporcionando nombre, direccion, cantidad de lotes, precio por vara cuadrada, porcentaje de interes, tamaño de lote, y el id que es un correlativo autogenerado.
-* RF3.2: El sistema debe permitir a los administradores editar la información de los proyectos existentes.
-* RF3.3: El sistema debe permitir a los administradores eliminar proyectos del sistema.
-* RF3.4: El sistema debe permitir a los usuarios buscar proyectos por nombre.
+* RF3.2: El sistema debe permitir a los administradores editar, eliminar la información de los proyectos existentes.
+* RF3.3: El sistema debe permitir a los usuarios buscar proyectos por nombre.
 
-### 4. Cálculo y Planificación de Pagos
-Descripción: El sistema debe gestionar el cálculo y la planificación de los pagos de los terrenos.
+### Diagrama
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/f5b8cd3e-146c-4a1b-8f2f-72a79315274f/version/v0.1/edit
 
-* RF4.1: El sistema debe calcular la tasa de interés aplicable según las políticas del proyecto.
-* RF4.2: El sistema debe calcular y mostrar el plan de pagos del financiamiento aprobado, incluyendo el monto de cada cuota y las fechas de pago.
-* RF4.3: El sistema debe permitir a los usuarios ver un resumen del préstamo, incluyendo la reserva, prima, las cuotas y el total a pagar.
-
-### 5. Gestión de Pagos de Financiamientos
+### 4. Gestión de Pagos de Financiamientos
 Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
-* RF5.1: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
-* RF5.2: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema actualizar el saldo pendiente del financiamiento del terreno.
-* RF5.3: El sistema debe enviar notificaciones a los usuarios cuando se realice un pago y cuando se acerque la fecha de vencimiento de una cuota.
+* RF4.1: El sistema debe calcular y notificar que un pago esta en mora, si dicho pago se encuentra vencido.
+* RF4.2: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
+* RF4.3: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema pueda actualizar el saldo pendiente del financiamiento del terreno.
+* RF4.4: El sistema debe enviar notificaciones al correo a los usuarios cuando el administrador apruebe un pago, tambien cuando se acerque la fecha de vencimiento de una cuota.
+* RF4.5: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo, incluyendo la reserva, prima, las cuotas.
 
-### 6. Gestión de Mora y Cobranza
-Descripción: El sistema debe gestionar los préstamos en mora.
-* RF6.1: El sistema debe identificar los préstamos en mora basándose en las fechas de vencimiento de las cuotas.
-* RF6.2: El sistema debe enviar notificaciones automáticas a los usuarios con préstamos en mora.
+### Diagrama
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/87d5128a-c420-44a7-a5aa-ac7d1925206c/version/v0.1/edit
 
-### 7. Reportes y Estados de Cuenta
+### 5. Reportes y Estados de Cuenta
 Descripción: El sistema debe generar reportes y estados de cuenta para los usuarios y administradores.
-* RF7.1: El sistema debe permitir a los usuarios generar y descargar estados de cuenta de sus financiamiento en formato PDF.
-* RF7.2: El sistema debe permitir a los administradores generar reportes de financiamientos activos, financiamientos pagados y financiamientos en mora.
-* RF7.3: El sistema debe permitir a los usuarios ver un historial detallado de todos los pagos realizados.
-* RF7.3: El sistema debe permitir a los administradores ver un balance por proyecto.
+* RF5.1: El sistema debe permitir a los usuarios generar y descargar estados de cuenta de sus financiamiento en formato PDF.
+* RF5.2: El sistema debe permitir a los administradores generar reportes de financiamientos activos, financiamientos pagados y financiamientos en mora.
+* RF5.3: El sistema debe permitir a los usuarios ver un historial detallado de todos los pagos realizados.
+* RF5.4: El sistema debe permitir a los administradores ver un balance por proyecto y un balance general.
 
-### 8. Seguridad y Autenticación
+### Diagrama
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/5c4987a0-e27e-40c9-9c98-a5604138b3bd/version/v0.1/edit
+
+### 6. Seguridad y Autenticación
 Descripción: El sistema debe garantizar la seguridad de los datos y la autenticación de los usuarios.
 
-* RF8.1:  El sistema debe requerir autenticación para acceder a las funcionalidades.
-* RF8.2: El sistema debe cifrar las contraseñas de los usuarios.
-* RF8.3: El sistema debe implementar controles de acceso basados en roles (usuarios, administradores).
+* RF6.1: El sistema debe requerir autenticación para acceder a las funcionalidades.
+* RF6.2: El sistema debe cifrar las contraseñas de los usuarios.
+* RF6.3: El sistema debe implementar controles de acceso basados en roles (usuarios, administradores).
 
 ## Etapa 2:
 ### 9. Gestion de Planos
