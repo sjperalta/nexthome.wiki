@@ -7,38 +7,41 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
 |      User          | <--------- | Administrator: User | <---------- | ReservationRequest    |
 +--------------------+            +---------------------+             +-----------------------+
 | - id: int          |            | + createUser()      |             | - id: int             |
-| - firstName: String|            | + uploadUserDocuments()|          | - lotId: int          |
+| - firstName: String|            | + uploadDocuments() |             | - lotId: int          |
 | - lastName: String |            | + changeStatus()    |             | - status: String      |
-| - email: String    |            | ---------------------             | - paymentTerm: int    |
-| - password: String |                                                | - national_id: string |
+| - email: String    |            +--------------------+              | - paymentTerm: int    |
+| - password: String |                                                | - created_at: date    |
+| - national_id: id  |                                                | - expiration_at: date |
 +--------------------+                                                | - userId: int         |
-|                    |                                                +-----------------------+
+| + userInfo()       |                                                +-----------------------+
 | + login()          |                                                | + createRequest()     |
 | + recoverPassword()|                                                | + approveRequest()    |
 +--------------------+                                                | + rejectRequest()     |
                                                                       | + uploadDocument()    |
+                                                                      | + documentStatus()    |
                                                                       +-----------------------+
                                                                                 ^
                                              -----------------------------------|
                                             |
                                             |
-                                  +-----------------------------+             +------------------------------+
-                                  |      Project                | <---------- |         Plan                 |
-                                  +---------------------------- +             +------------------------------+
-                                  | - id: int                   |             | - id: int                    |
-                                  | - name: String              |             | - documentUrl: string        |
-                                  | - address: String           |             +------------------------------+
-                                  | - lotCount: int             |             | + addPlan()                  |
-                                  | - pricePerSquareMeter: float|             | + associateWithLot(lot, zone)|
-                                  | - interestRate: float       |             +------------------------------+
+                                  +-----------------------------+             +-------------------------+           +----------------------+
+                                  |      Project                | <---------- |         Documents       | <-------- |    DocumentType      |
+                                  +---------------------------- +             +-------------------------+           +----------------------+
+                                  | - id: int                   |             | - id: int               |           | - NationalId         |    
+                                  | - name: String              |             | - documentUrl: string   |           | - RTN                |
+                                  | - address: String           |             | + documentType: int     |           | - Plan               |
+                                  | - lotCount: int             |             | + addDocument()         |           +----------------------+
+                                  | - pricePerSquareMeter: float|             | + uploadDocument()      |
+                                  | - interestRate: float       |             +-------------------------+
                                   | - lotSize: float            |
+                                  | - documentId: id            |
                                   +-----------------------------+
-                                  | + addProject()              |
-                                  | + editProject()             |
-                                  | + deleteProject()           |
-                                  | + searchProject()           |
-                                  | + addLots()                 |
-                                  | + addLot()                  |
+                                  | + addProject(Project)       |
+                                  | + editProject(id)           |
+                                  | + deleteProject(id)         |
+                                  | + searchProject(name)       |
+                                  | + addLots(List<Lot>)        |
+                                  | + addLot(Lot)               |
                                   +-----------------------------+
                                             ^
                                             |
@@ -51,27 +54,27 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                   | - status: String     |
                                   | - projectId: int     |
                                   +----------------------+
-                                  | + reserve()          |
-                                  | + release()          |
+                                  | + reserve(id)        |
+                                  | + release(id)        |
                                   +----------------------+
                                             ^
                                             |
                                             |
-                                  +----------------------+
-                                  |  Contract            |
-                                  +----------------------+
-                                  | - id: int            |
-                                  | - interest rate: int |
-                                  | - start Date: date   |
-                                  | - end Date: date     |
-                                  | - tota_amount: int   |
+                                  +--------------------------+
+                                  |  Contract                |
+                                  +--------------------------+
+                                  | - id: int                |
+                                  | - interest rate: int     |
+                                  | - start Date: date       |
+                                  | - end Date: date         |
+                                  | - tota_amount: int       |
                                   | - payment_frecuency: int |
                                   | - payment_schedule: int  |
-                                  | - status: String     |
-                                  | - lotId: int         |
-                                  +----------------------+
+                                  | - status: string         |
+                                  | - lotId: int             |
+                                  +--------------------------+
                                   | + generatePaymentSchedule() |
-                                  +----------------------+
+                                  +--------------------------+
                                             ^
                                             |
                                             |
@@ -99,8 +102,9 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
                                   | - status: string     |
                                   | - userId: string     |
                                   +----------------------+
-                                  | + registerPayment()  |
-                                  | + approvePayment()   |
+                                  | + pay(id)            |
+                                  | + approve(id)        |
+                                  | + status(id)         |
                                   +----------------------+
 ```
 
