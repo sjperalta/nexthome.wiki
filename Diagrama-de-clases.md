@@ -12,7 +12,7 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
 | - email: String    |            | ---------------------             | - paymentTerm: int    |
 | - password: String |                                                | - national_id: string |
 +--------------------+                                                | - userId: int         |
-| + register()       |                                                +-----------------------+
+|                    |                                                +-----------------------+
 | + login()          |                                                | + createRequest()     |
 | + recoverPassword()|                                                | + approveRequest()    |
 +--------------------+                                                | + rejectRequest()     |
