@@ -16,6 +16,7 @@ Claro, aquí tienes un ejemplo de cómo se podría estructurar un diagrama de cl
 | + login()          |                                                | + createRequest()     |
 | + recoverPassword()|                                                | + approveRequest()    |
 +--------------------+                                                | + rejectRequest()     |
+                                                                      | + uploadDocument()    |
                                                                       +-----------------------+
                                                                                 ^
                                              -----------------------------------|
