@@ -19,11 +19,13 @@ https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/d
 
 ### 2. Administración de solicitudes de Reserva
 Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos de los usuarios.
-* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado y el plazo de pago.
+* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento (Directo, bancario, Contado).
 * RF2.2: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
 * RF2.3: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
 * RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
-
+* RF2.5: El sistema debe permitir a los administradores efectuar una devolucion, esto cancela la solitud y contrato existente.
+* RF2.6: El sistema debe permitir a los administradores, vendedores visualizar documentos tales como (contrato, recesion)
+* RF2.6: Los usuarios creados por vendedores unicamente seran visubles por la persona que los creo, administrador puede visualizar todos)
 ### Diagrama
 ![2  Solicitud de Reserva-2024-06-25-235357](https://github.com/sjperalta/nexthome/assets/122115892/c0d1c3d5-37cc-442b-8a74-0ce7f60a80ab)
 
@@ -43,11 +45,12 @@ https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/d
 
 ### 4. Gestión de Pagos de Financiamientos
 Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
-* RF4.1: El sistema debe calcular y notificar que un pago esta en mora, si dicho pago se encuentra vencido.
+* RF4.1: El sistema debe calcular y notificar que un pago esta en mora, si dicho pago se encuentra vencido, el cobro sera a partir del 5 dia.
 * RF4.2: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
 * RF4.3: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema pueda actualizar el saldo pendiente del financiamiento del terreno.
 * RF4.4: El sistema debe enviar notificaciones al correo a los usuarios cuando el administrador apruebe un pago, tambien cuando se acerque la fecha de vencimiento de una cuota.
-* RF4.5: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo, incluyendo la reserva, prima, las cuotas.
+* RF4.5: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo por proyecto, incluyendo la reserva, prima, las cuotas, y una grafica de su progreso.
+* RF4.6: El sistema debe calcular el score crediticio del cliente, el calculo en cada momento que el cliente hace una operacion.
 
 ### Diagrama
 ![4  Financiamientos-2024-06-25-235443](https://github.com/sjperalta/nexthome/assets/122115892/95017c69-075c-47d9-9d72-b0a3b193fa85)
