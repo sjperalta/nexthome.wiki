@@ -26,7 +26,7 @@ Descripción: El sistema debe gestionar la información de los proyectos disponi
 * RF2.3: El sistema debe permitir a los usuarios buscar proyectos por nombre, descripcion, direccion.
 * RF2.4: El sitema creara una lista de lote basado en la cantidad de lotes que especifique el usuario en la creacion del proyecto, cada lote tiene la siguiente informacion: referencia del proyecto, id, nombre, largo, ancho y precio, el precio es un campo calculado con la siguiente formula: largo * ancho * precio por vara cuadrada del proyecto.
 * RF2.5: El usuario administrador podra editar/eliminar los lotes perteneciente al proyecto.
-* RF2.6: El usuario administrador y vendedores tendran la opcion de reservar, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento, los tipos son directo, bancario, Contado.
+* RF2.6: El usuario administrador y vendedores tendran la opcion de reservar, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento, los tipos son directo, bancario, Contado, usuario solicitante, usuario creador de la solicitud.
 * RF2.7: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
 * RF2.8: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
 * RF2.9: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
@@ -34,6 +34,7 @@ Descripción: El sistema debe gestionar la información de los proyectos disponi
 * RF2.11: El sistema generar un documento de contrato, y recesion por cada solicitud de reserva creada.
 * RF2.12: Los lotes son visibles para los administradores y vendedores.
 * RF2.13: Los documentos de contrato y recesion, son plantillas en formato Markdown generadas con la informacion general del usuario, lote que esta reservando, y precio a pagar. 
+* RF2.14: El sistema envia un correo electronico con el documento de contrato al usuario solocitante cuando se aprueba una solicitud de reserva.
 
 ### Diagrama
 ![3  Gestion de proyectos-2024-06-25-235418](https://github.com/sjperalta/nexthome/assets/122115892/ded16260-2d9d-40db-8548-1df9e36d6775)
