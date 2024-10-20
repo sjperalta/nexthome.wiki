@@ -25,7 +25,7 @@ Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos d
 * RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
 * RF2.5: El sistema debe permitir a los administradores efectuar una devolucion, esto cancela la solitud y contrato existente.
 * RF2.6: El sistema debe permitir a los administradores, vendedores visualizar documentos tales como (contrato, recesion)
-* RF2.6: Los usuarios creados por vendedores unicamente seran visubles por la persona que los creo, administrador puede visualizar todos)
+* RF2.7: Los usuarios creados por vendedores unicamente seran visubles por la persona que los creo, administrador puede visualizar todos)
 ### Diagrama
 ![2  Solicitud de Reserva-2024-06-25-235357](https://github.com/sjperalta/nexthome/assets/122115892/c0d1c3d5-37cc-442b-8a74-0ce7f60a80ab)
 
