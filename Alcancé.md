@@ -7,7 +7,7 @@ Es una innovadora plataforma diseñada para simplificar y optimizar la gestión 
 
 Descripción: El sistema debe permitir el registro de nuevos usuarios.
 
-* RF1.1: El sistema debe permitir que un usuario con el rol de vendedor, poder registre usuarios proporcionando nombre completo, correo electrónico.
+* RF1.1: El sistema debe permitir que un usuario con el rol de vendedor o administrador, poder registre usuarios proporcionando nombre completo, correo electrónico.
 * RF1.2: El sistema debe validar que el correo electrónico no esté ya en uso.
 * RF1.3: El sistema debe enviar un correo de confirmación al correo del usuario despues de ser registrado por el sistema.
 * RF1.4: El sistema debe permitir a los usuarios recuperar su contraseña mediante el correo electrónico.
