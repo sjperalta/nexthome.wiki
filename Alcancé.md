@@ -19,7 +19,7 @@ https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/d
 
 ### 2. Administración de solicitudes de Reserva
 Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos de los usuarios.
-* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento (Directo, bancario, Contado).
+* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento, los tipos son directo, bancario, Contado.
 * RF2.2: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
 * RF2.3: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
 * RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
