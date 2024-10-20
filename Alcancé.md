@@ -45,17 +45,25 @@ https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/d
 
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/995920ea-1acd-4bad-940c-b08d5c333b25/version/v0.1/edit
 
-### 4. Gestión de Pagos de Financiamientos
+### 3. Gestión de Pagos de Financiamientos
 Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
-* RF4.1: El sistema debe calcular y notificar que un pago esta en mora, si dicho pago se encuentra vencido, el cobro sera a partir del 5 dia.
-* RF4.2: El sistema debe permitir a los usuarios subir comprobantes de pagos de sus cuotas.
-* RF4.3: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema pueda actualizar el saldo pendiente del financiamiento del terreno.
-* RF4.4: El sistema debe enviar notificaciones al correo a los usuarios cuando el administrador apruebe un pago, tambien cuando se acerque la fecha de vencimiento de una cuota.
-* RF4.5: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo por proyecto, incluyendo la reserva, prima, las cuotas, y una grafica de su progreso.
-* RF4.6: El sistema debe calcular el score crediticio del cliente, el calculo en cada momento que el cliente hace una operacion.
+* RF3.1: La reserva tendra campos adiciones, saldo pendiente, monto de la prima, y el monto de la reserva.
+* RF3.2: Cuando la reserva sea aprobados y el `financing_type` de la reserva es `direct` el sistema creara una lista de pagos. 
+por ejemplo si el payment_term es 12, en total tendremos 14 pagos, uno de los pagos tiene el monto de la reserva, otro es el monto de la prima, y los 12 restantes entonces aplicaria la siguiente formula: (precio lote - reserva - prima) / payment_term.
+* RF3.3: Cuando la reserva sea aprobados y el `financing_type` de la reserva es `bank` el sistema creara un solo pago. 
+* RF3.4: Cuando la reserva sea aprobados y el `financing_type` de la reserva es `cash` el sistema creara un solo pago. 
+* RF3.5: El saldo pendiente de la reserva se actualiza cada vez que un administrador aprueba un pago, formula: saldo pendiente -= cantidad de pago.
+* RF3.6: La definicion de un pago debera tener los siguientes campos: fecha vencimiento, monto, id reserva, fecha pago, documento de comprobante, estado (aprobado, pendiente, correccion). 
+* RF3.7: El sistema notificar que un pago esta en mora depues que dicho pago expire.
+* RF3.8: El sistema debe permitir a los usuarios subir comprobantes de pagos a cada una de sus cuotas.
+* RF3.9: El sistema debe avisar al administrador sobre cada archivo de pago subido por los usuarios, para que que el administrador pueda aprobar dicho pago y asi el sistema pueda actualizar el saldo pendiente del financiamiento del terreno.
+* RF3.10: La sistema actualiza la Reserva, actualiza el saldo pendiente por cada vez que el administrador aprueba un pago.
+* RF3.11: El sistema debe enviar notificaciones al correo a los usuarios cuando el administrador apruebe un pago, tambien cuando se acerque la fecha de vencimiento de una cuota.
+* RF3.12: El sistema debe permitir a los usuarios ver un dashboard con desgloce del préstamo por proyecto, incluyendo la reserva, prima, las cuotas, y una grafica de su progreso.
+* RF3.13: El sistema debe calcular el score crediticio del cliente, el calculo en cada momento que el cliente hace una operacion.
 
 ### Diagrama
-![4  Financiamientos-2024-06-25-235443](https://github.com/sjperalta/nexthome/assets/122115892/95017c69-075c-47d9-9d72-b0a3b193fa85)
+![3  Financiamientos-2024-06-25-235443](https://github.com/sjperalta/nexthome/assets/122115892/95017c69-075c-47d9-9d72-b0a3b193fa85)
 
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/87d5128a-c420-44a7-a5aa-ac7d1925206c/version/v0.1/edit
 
