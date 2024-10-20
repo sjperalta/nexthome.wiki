@@ -11,37 +11,38 @@ Descripción: El sistema debe permitir el registro de nuevos usuarios.
 * RF1.2: El sistema debe validar que el correo electrónico no esté ya en uso.
 * RF1.3: El sistema debe enviar un correo de confirmación al correo del usuario despues de ser registrado por el sistema.
 * RF1.4: El sistema debe permitir a los usuarios recuperar su contraseña mediante el correo electrónico.
+* RF1.5: El sistema debe permitir a los administradores y vendedores buscar usuarios.
 
 ## Diagrama
 ![1  Cuentas de Usuario-2024-06-25-235311](https://github.com/sjperalta/nexthome/assets/122115892/f26d777a-41c7-4f7e-adbe-13b2274fdb1e)
 
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/4fe65bdf-d7d5-4a49-804a-947c2f1af59c/version/v0.1/edit
 
-### 2. Administración de solicitudes de Reserva
-Descripción: El sistema debe gestionar las solicitudes de reserva de terrenos de los usuarios.
-* RF2.1: El sistema debe permitir a los administrador o vendedores crear una  solicitud de reserva de lotes, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento, los tipos son directo, bancario, Contado.
-* RF2.2: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
-* RF2.3: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
-* RF2.4: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
-* RF2.5: El sistema debe permitir a los administradores efectuar una devolucion, esto cancela la solitud y contrato existente.
-* RF2.6: El sistema debe permitir a los administradores, vendedores visualizar documentos tales como (contrato, recesion)
-* RF2.7: Los usuarios creados por vendedores unicamente seran visubles por la persona que los creo, administrador puede visualizar todos)
-### Diagrama
-![2  Solicitud de Reserva-2024-06-25-235357](https://github.com/sjperalta/nexthome/assets/122115892/c0d1c3d5-37cc-442b-8a74-0ce7f60a80ab)
+### 2. Gestion de proyectos y Administración de solicitudes de Reserva
+Descripción: El sistema debe gestionar la información de los proyectos disponibles, y tambien gestionar las solicitudes de reserva de terrenos de los usuarios.
 
-https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/995920ea-1acd-4bad-940c-b08d5c333b25/version/v0.1/edit
-
-### 3. Gestión de Proyectos
-Descripción: El sistema debe gestionar la información de los proyectos disponibles.
-
-* RF3.1: El sistema debe permitir a los administradores agregar nuevos proyectos proporcionando nombre, direccion, cantidad de lotes, precio por vara cuadrada, porcentaje de interes, tamaño de lote, y el id que es un correlativo autogenerado.
-* RF3.2: El sistema debe permitir a los administradores editar, eliminar la información de los proyectos existentes.
-* RF3.3: El sistema debe permitir a los usuarios buscar proyectos por nombre.
+* RF2.1: El sistema debe permitir a los administradores agregar nuevos proyectos, un proyecto requiere los siguientes campos: Nombre, Descripcion, Direccion, Cantidad de lotes, precio por vara cuadrada, porcentaje de interes, guid que es un guid autogenerado.
+* RF2.2: El sistema debe permitir a los administradores editar, eliminar los proyectos existentes.
+* RF2.3: El sistema debe permitir a los usuarios buscar proyectos por nombre, descripcion, direccion.
+* RF2.4: El sitema creara una lista de lote basado en la cantidad de lotes que especifique el usuario en la creacion del proyecto, cada lote tiene la siguiente informacion: referencia del proyecto, id, nombre, largo, ancho y precio, el precio es un campo calculado con la siguiente formula: largo * ancho * precio por vara cuadrada del proyecto.
+* RF2.5: El usuario administrador podra editar/eliminar los lotes perteneciente al proyecto.
+* RF2.6: El usuario administrador y vendedores tendran la opcion de reservar, la informacion que debera de porporcionar es el id del lote deseado, el plazo de pago, especificar el tipo de financiamiento, los tipos son directo, bancario, Contado.
+* RF2.7: El sistema debe permitir a los usuarios cargar documentos necesarios (como identificación, RTN) para la solicitud de la reserva.
+* RF2.8: El sistema debe mostrar el estado de la solicitud de reserva (pendiente, aprobado, rechazado).
+* RF2.9: El sistema debe permitir a los administradores listar, revisar y aprobar o rechazar solicitudes de reserva.
+* RF2.10: Los administradores tienen la opcion de devolucion, esta opcion cancela la solitud de reserva.
+* RF2.11: El sistema generar un documento de contrato, y recesion por cada solicitud de reserva creada.
+* RF2.12: Los lotes son visibles para los administradores y vendedores.
+* RF2.13: Los documentos de contrato y recesion, son plantillas en formato Markdown generadas con la informacion general del usuario, lote que esta reservando, y precio a pagar. 
 
 ### Diagrama
 ![3  Gestion de proyectos-2024-06-25-235418](https://github.com/sjperalta/nexthome/assets/122115892/ded16260-2d9d-40db-8548-1df9e36d6775)
 
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/f5b8cd3e-146c-4a1b-8f2f-72a79315274f/version/v0.1/edit
+
+![2  Solicitud de Reserva-2024-06-25-235357](https://github.com/sjperalta/nexthome/assets/122115892/c0d1c3d5-37cc-442b-8a74-0ce7f60a80ab)
+
+https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/995920ea-1acd-4bad-940c-b08d5c333b25/version/v0.1/edit
 
 ### 4. Gestión de Pagos de Financiamientos
 Descripción: El sistema debe gestionar los pagos realizados por los usuarios.
