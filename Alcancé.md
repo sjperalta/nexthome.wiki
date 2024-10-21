@@ -67,12 +67,13 @@ por ejemplo si el payment_term es 12, en total tendremos 14 pagos, uno de los pa
 
 https://www.mermaidchart.com/app/projects/87f376fc-8467-4f1a-acc1-2d3b8bbee486/diagrams/87d5128a-c420-44a7-a5aa-ac7d1925206c/version/v0.1/edit
 
-### 5. Reportes y Estados de Cuenta
+### 4. Reportes y Estados de Cuenta
 Descripción: El sistema debe generar reportes y estados de cuenta para los usuarios y administradores.
-* RF5.1: El sistema debe permitir a los usuarios generar y descargar estados de cuenta de sus financiamiento en formato PDF.
-* RF5.2: El sistema debe permitir a los administradores generar reportes de financiamientos activos, financiamientos pagados y financiamientos en mora.
+* RF5.1: El sistema debe permitir a los usuarios generar el estado de cuenta de un contrato. 
+* RF5.2: El sistema debe permitir a los administradores generar reportes de los contratos activos, financiamientos pagados y financiamientos en mora.
 * RF5.3: El sistema debe permitir a los usuarios ver un historial detallado de todos los pagos realizados.
 * RF5.4: El sistema debe permitir a los administradores ver un balance por proyecto y un balance general.
+* RF5.1: El sistema debe permitir a los usuarios descargar el estadod de cuenta en formato PDF.
 
 ### Diagrama
 ![5  Reporteria-2024-06-25-235500](https://github.com/sjperalta/nexthome/assets/122115892/9ebd25b9-17b0-4249-9a49-fe3f9b4cc9ca)
